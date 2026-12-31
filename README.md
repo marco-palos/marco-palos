@@ -14,10 +14,10 @@ Me enfoco en la automatización industrial y la inteligencia artificial aplicada
 
 ## 🚀 Proyectos destacados
 
-- 🔍 [**Proyecto de Visión**](https://github.com/perry259/Proyecto---Vsion) — Sistema de visión artificial con YOLOv8 y OpenCV para detección de cascos de seguridad en tiempo real, orientado a la seguridad industrial.
-- 🧠 [**Proyecto Sistemas Expertos**](https://github.com/perry259/Proyecto-Sistemas-Expertos) — Sistema experto que investiga por qué los automóviles se degradan con el tiempo.
-- ⚙️ [**Motor de inferencia**](https://github.com/perry259/motor-de-inferencia) — Motor de inferencia para sistemas basados en reglas.
-- 🤖 [**Prácticas de IA**](https://github.com/perry259/practicas-IA) — Prácticas de inteligencia artificial en Python: búsqueda en anchura, en profundidad y de costo uniforme.
+- 🔍 [**Proyecto de Visión**](https://github.com/marco-palos/Proyecto---Vsion) — Sistema de visión artificial con YOLOv8 y OpenCV para detección de cascos de seguridad en tiempo real, orientado a la seguridad industrial.
+- 🧠 [**Proyecto Sistemas Expertos**](https://github.com/marco-palos/Proyecto-Sistemas-Expertos) — Sistema experto que investiga por qué los automóviles se degradan con el tiempo.
+- ⚙️ [**Motor de inferencia**](https://github.com/marco-palos/motor-de-inferencia) — Motor de inferencia para sistemas basados en reglas.
+- 🤖 [**Prácticas de IA**](https://github.com/marco-palos/practicas-IA) — Prácticas de inteligencia artificial en Python: búsqueda en anchura, en profundidad y de costo uniforme.
 
 ## 📫 Contacto laboral
 
